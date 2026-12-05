@@ -1,0 +1,774 @@
+<?xml version="1.0" encoding="ISO-8859-1" ?><manifest>
+  <library name="pet_U_boxkitty" version="0.1">
+    <assets>
+      <asset name="h_lay_ptr_7808_2_0" mimeType="image/png">
+        <param key="offset" value="-4,34"/>
+      </asset>
+      <asset name="h_lay_ptr_7808_2_1" mimeType="image/png">
+        <param key="offset" value="-4,34"/>
+      </asset>
+      <asset name="h_lay_ptr_7808_2_2" mimeType="image/png">
+        <param key="offset" value="-4,34"/>
+      </asset>
+      <asset name="h_lay_ptr_7808_2_3" mimeType="image/png">
+        <param key="offset" value="-4,34"/>
+      </asset>
+      <asset name="h_lay_ptr_7808_2_4" mimeType="image/png">
+        <param key="offset" value="-4,34"/>
+      </asset>
+      <asset name="h_lay_ptr_7808_2_5" mimeType="image/png">
+        <param key="offset" value="-4,34"/>
+      </asset>
+      <asset name="h_lay_ptr_7808_2_6" mimeType="image/png">
+        <param key="offset" value="-4,34"/>
+      </asset>
+      <asset name="h_lay_ptr_7808_2_7" mimeType="image/png">
+        <param key="offset" value="-4,34"/>
+      </asset>
+      <asset name="h_lay_ptl_7808_2_0" mimeType="image/png">
+        <param key="offset" value="-32,12"/>
+      </asset>
+      <asset name="h_lay_ptl_7808_2_1" mimeType="image/png">
+        <param key="offset" value="-32,12"/>
+      </asset>
+      <asset name="h_lay_ptl_7808_2_2" mimeType="image/png">
+        <param key="offset" value="-32,12"/>
+      </asset>
+      <asset name="h_lay_ptl_7808_2_3" mimeType="image/png">
+        <param key="offset" value="-32,12"/>
+      </asset>
+      <asset name="h_lay_ptl_7808_2_4" mimeType="image/png">
+        <param key="offset" value="-32,12"/>
+      </asset>
+      <asset name="h_lay_ptl_7808_2_5" mimeType="image/png">
+        <param key="offset" value="-32,12"/>
+      </asset>
+      <asset name="h_lay_ptl_7808_2_6" mimeType="image/png">
+        <param key="offset" value="-32,12"/>
+      </asset>
+      <asset name="h_lay_ptl_7808_2_7" mimeType="image/png">
+        <param key="offset" value="-32,12"/>
+      </asset>
+      <asset name="h_lay_pt_7808_2_0" mimeType="image/png">
+        <param key="offset" value="-7,6"/>
+      </asset>
+      <asset name="h_lay_pt_7808_2_1" mimeType="image/png">
+        <param key="offset" value="-7,6"/>
+      </asset>
+      <asset name="h_lay_pt_7808_2_2" mimeType="image/png">
+        <param key="offset" value="-7,6"/>
+      </asset>
+      <asset name="h_lay_pt_7808_2_3" mimeType="image/png">
+        <param key="offset" value="-7,6"/>
+      </asset>
+      <asset name="h_lay_pt_7808_2_4" mimeType="image/png">
+        <param key="offset" value="-7,6"/>
+      </asset>
+      <asset name="h_lay_pt_7808_2_5" mimeType="image/png">
+        <param key="offset" value="-7,6"/>
+      </asset>
+      <asset name="h_lay_pt_7808_2_6" mimeType="image/png">
+        <param key="offset" value="-7,6"/>
+      </asset>
+      <asset name="h_lay_pt_7808_2_7" mimeType="image/png">
+        <param key="offset" value="-7,6"/>
+      </asset>
+      <asset name="h_std_ptr_7808_7_0" mimeType="image/png">
+        <param key="offset" value="-42,13"/>
+      </asset>
+      <asset name="h_std_ptr_7808_3_0" mimeType="image/png">
+        <param key="offset" value="1,13"/>
+      </asset>
+      <asset name="h_std_ptr_7808_0_0" mimeType="image/png">
+        <param key="offset" value="-34,11"/>
+      </asset>
+      <asset name="h_std_ptr_7808_1_0" mimeType="image/png">
+        <param key="offset" value="-18,8"/>
+      </asset>
+      <asset name="h_std_ptr_7808_2_0" mimeType="image/png">
+        <param key="offset" value="1,13"/>
+      </asset>
+      <asset name="h_std_ptr_7808_7_1" mimeType="image/png">
+        <param key="offset" value="-42,13"/>
+      </asset>
+      <asset name="h_std_ptr_7808_3_1" mimeType="image/png">
+        <param key="offset" value="1,13"/>
+      </asset>
+      <asset name="h_std_ptr_7808_0_1" mimeType="image/png">
+        <param key="offset" value="-34,11"/>
+      </asset>
+      <asset name="h_std_ptr_7808_1_1" mimeType="image/png">
+        <param key="offset" value="-16,8"/>
+      </asset>
+      <asset name="h_std_ptr_7808_2_1" mimeType="image/png">
+        <param key="offset" value="2,13"/>
+      </asset>
+      <asset name="h_std_ptr_7808_7_2" mimeType="image/png">
+        <param key="offset" value="-42,13"/>
+      </asset>
+      <asset name="h_std_ptr_7808_3_2" mimeType="image/png">
+        <param key="offset" value="-1,13"/>
+      </asset>
+      <asset name="h_std_ptr_7808_0_2" mimeType="image/png">
+        <param key="offset" value="-34,11"/>
+      </asset>
+      <asset name="h_std_ptr_7808_1_2" mimeType="image/png">
+        <param key="offset" value="-18,8"/>
+      </asset>
+      <asset name="h_std_ptr_7808_2_2" mimeType="image/png">
+        <param key="offset" value="0,13"/>
+      </asset>
+      <asset name="h_std_ptr_7808_7_3" mimeType="image/png">
+        <param key="offset" value="-42,13"/>
+      </asset>
+      <asset name="h_std_ptr_7808_3_3" mimeType="image/png">
+        <param key="offset" value="0,13"/>
+      </asset>
+      <asset name="h_std_ptr_7808_0_3" mimeType="image/png">
+        <param key="offset" value="-34,11"/>
+      </asset>
+      <asset name="h_std_ptr_7808_1_3" mimeType="image/png">
+        <param key="offset" value="-19,8"/>
+      </asset>
+      <asset name="h_std_ptr_7808_2_3" mimeType="image/png">
+        <param key="offset" value="-1,13"/>
+      </asset>
+      <asset name="h_std_ptr_7808_7_4" mimeType="image/png">
+        <param key="offset" value="-42,14"/>
+      </asset>
+      <asset name="h_std_ptr_7808_3_4" mimeType="image/png">
+        <param key="offset" value="0,14"/>
+      </asset>
+      <asset name="h_std_ptr_7808_0_4" mimeType="image/png">
+        <param key="offset" value="-34,12"/>
+      </asset>
+      <asset name="h_std_ptr_7808_1_4" mimeType="image/png">
+        <param key="offset" value="-21,9"/>
+      </asset>
+      <asset name="h_std_ptr_7808_2_4" mimeType="image/png">
+        <param key="offset" value="-1,14"/>
+      </asset>
+      <asset name="h_std_ptr_7808_7_5" mimeType="image/png">
+        <param key="offset" value="-42,14"/>
+      </asset>
+      <asset name="h_std_ptr_7808_3_5" mimeType="image/png">
+        <param key="offset" value="-1,14"/>
+      </asset>
+      <asset name="h_std_ptr_7808_0_5" mimeType="image/png">
+        <param key="offset" value="-34,12"/>
+      </asset>
+      <asset name="h_std_ptr_7808_1_5" mimeType="image/png">
+        <param key="offset" value="-22,9"/>
+      </asset>
+      <asset name="h_std_ptr_7808_2_5" mimeType="image/png">
+        <param key="offset" value="-1,14"/>
+      </asset>
+      <asset name="h_std_ptr_7808_7_6" mimeType="image/png">
+        <param key="offset" value="-42,13"/>
+      </asset>
+      <asset name="h_std_ptr_7808_3_6" mimeType="image/png">
+        <param key="offset" value="0,13"/>
+      </asset>
+      <asset name="h_std_ptr_7808_0_6" mimeType="image/png">
+        <param key="offset" value="-34,11"/>
+      </asset>
+      <asset name="h_std_ptr_7808_1_6" mimeType="image/png">
+        <param key="offset" value="-21,8"/>
+      </asset>
+      <asset name="h_std_ptr_7808_2_6" mimeType="image/png">
+        <param key="offset" value="-1,13"/>
+      </asset>
+      <asset name="h_std_ptr_7808_7_7" mimeType="image/png">
+        <param key="offset" value="-42,13"/>
+      </asset>
+      <asset name="h_std_ptr_7808_3_7" mimeType="image/png">
+        <param key="offset" value="-1,13"/>
+      </asset>
+      <asset name="h_std_ptr_7808_0_7" mimeType="image/png">
+        <param key="offset" value="-34,11"/>
+      </asset>
+      <asset name="h_std_ptr_7808_1_7" mimeType="image/png">
+        <param key="offset" value="-19,8"/>
+      </asset>
+      <asset name="h_std_ptr_7808_2_7" mimeType="image/png">
+        <param key="offset" value="-1,13"/>
+      </asset>
+      <asset name="h_std_pt_7808_7_0" mimeType="image/png">
+        <param key="offset" value="-34,29"/>
+      </asset>
+      <asset name="h_std_pt_7808_3_0" mimeType="image/png">
+        <param key="offset" value="-30,29"/>
+      </asset>
+      <asset name="h_std_pt_7808_0_0" mimeType="image/png">
+        <param key="offset" value="-34,26"/>
+      </asset>
+      <asset name="h_std_pt_7808_1_0" mimeType="image/png">
+        <param key="offset" value="-35,26"/>
+      </asset>
+      <asset name="h_std_pt_7808_2_0" mimeType="image/png">
+        <param key="offset" value="-29,28"/>
+      </asset>
+      <asset name="h_std_ptl_7808_7_0" mimeType="image/png">
+        <param key="offset" value="-36,28"/>
+      </asset>
+      <asset name="h_std_ptl_7808_3_0" mimeType="image/png">
+        <param key="offset" value="-33,33"/>
+      </asset>
+      <asset name="h_std_ptl_7808_0_0" mimeType="image/png">
+        <param key="offset" value="-37,23"/>
+      </asset>
+      <asset name="h_std_ptl_7808_1_0" mimeType="image/png">
+        <param key="offset" value="-34,25"/>
+      </asset>
+      <asset name="h_std_ptl_7808_2_0" mimeType="image/png">
+        <param key="offset" value="-31,29"/>
+      </asset>
+      <asset name="h_std_pt_7808_7_1" mimeType="image/png">
+        <param key="offset" value="-34,29"/>
+      </asset>
+      <asset name="h_std_pt_7808_3_1" mimeType="image/png">
+        <param key="offset" value="-30,29"/>
+      </asset>
+      <asset name="h_std_pt_7808_0_1" mimeType="image/png">
+        <param key="offset" value="-34,26"/>
+      </asset>
+      <asset name="h_std_pt_7808_1_1" mimeType="image/png">
+        <param key="offset" value="-35,26"/>
+      </asset>
+      <asset name="h_std_pt_7808_2_1" mimeType="image/png">
+        <param key="offset" value="-29,28"/>
+      </asset>
+      <asset name="h_std_ptl_7808_7_1" mimeType="image/png">
+        <param key="offset" value="-36,28"/>
+      </asset>
+      <asset name="h_std_ptl_7808_3_1" mimeType="image/png">
+        <param key="offset" value="-33,33"/>
+      </asset>
+      <asset name="h_std_ptl_7808_0_1" mimeType="image/png">
+        <param key="offset" value="-37,23"/>
+      </asset>
+      <asset name="h_std_ptl_7808_1_1" mimeType="image/png">
+        <param key="offset" value="-34,25"/>
+      </asset>
+      <asset name="h_std_ptl_7808_2_1" mimeType="image/png">
+        <param key="offset" value="-31,29"/>
+      </asset>
+      <asset name="h_std_pt_7808_7_2" mimeType="image/png">
+        <param key="offset" value="-34,29"/>
+      </asset>
+      <asset name="h_std_pt_7808_3_2" mimeType="image/png">
+        <param key="offset" value="-30,29"/>
+      </asset>
+      <asset name="h_std_pt_7808_0_2" mimeType="image/png">
+        <param key="offset" value="-34,26"/>
+      </asset>
+      <asset name="h_std_pt_7808_1_2" mimeType="image/png">
+        <param key="offset" value="-35,26"/>
+      </asset>
+      <asset name="h_std_pt_7808_2_2" mimeType="image/png">
+        <param key="offset" value="-29,28"/>
+      </asset>
+      <asset name="h_std_ptl_7808_7_2" mimeType="image/png">
+        <param key="offset" value="-36,28"/>
+      </asset>
+      <asset name="h_std_ptl_7808_3_2" mimeType="image/png">
+        <param key="offset" value="-33,33"/>
+      </asset>
+      <asset name="h_std_ptl_7808_0_2" mimeType="image/png">
+        <param key="offset" value="-37,23"/>
+      </asset>
+      <asset name="h_std_ptl_7808_1_2" mimeType="image/png">
+        <param key="offset" value="-34,25"/>
+      </asset>
+      <asset name="h_std_ptl_7808_2_2" mimeType="image/png">
+        <param key="offset" value="-31,29"/>
+      </asset>
+      <asset name="h_std_pt_7808_7_3" mimeType="image/png">
+        <param key="offset" value="-34,29"/>
+      </asset>
+      <asset name="h_std_pt_7808_3_3" mimeType="image/png">
+        <param key="offset" value="-30,29"/>
+      </asset>
+      <asset name="h_std_pt_7808_0_3" mimeType="image/png">
+        <param key="offset" value="-34,26"/>
+      </asset>
+      <asset name="h_std_pt_7808_1_3" mimeType="image/png">
+        <param key="offset" value="-35,26"/>
+      </asset>
+      <asset name="h_std_pt_7808_2_3" mimeType="image/png">
+        <param key="offset" value="-29,28"/>
+      </asset>
+      <asset name="h_std_ptl_7808_7_3" mimeType="image/png">
+        <param key="offset" value="-36,28"/>
+      </asset>
+      <asset name="h_std_ptl_7808_3_3" mimeType="image/png">
+        <param key="offset" value="-33,33"/>
+      </asset>
+      <asset name="h_std_ptl_7808_0_3" mimeType="image/png">
+        <param key="offset" value="-37,23"/>
+      </asset>
+      <asset name="h_std_ptl_7808_1_3" mimeType="image/png">
+        <param key="offset" value="-34,25"/>
+      </asset>
+      <asset name="h_std_ptl_7808_2_3" mimeType="image/png">
+        <param key="offset" value="-31,29"/>
+      </asset>
+      <asset name="h_std_pt_7808_7_4" mimeType="image/png">
+        <param key="offset" value="-34,29"/>
+      </asset>
+      <asset name="h_std_pt_7808_3_4" mimeType="image/png">
+        <param key="offset" value="-30,29"/>
+      </asset>
+      <asset name="h_std_pt_7808_0_4" mimeType="image/png">
+        <param key="offset" value="-34,26"/>
+      </asset>
+      <asset name="h_std_pt_7808_1_4" mimeType="image/png">
+        <param key="offset" value="-35,26"/>
+      </asset>
+      <asset name="h_std_pt_7808_2_4" mimeType="image/png">
+        <param key="offset" value="-29,28"/>
+      </asset>
+      <asset name="h_std_ptl_7808_7_4" mimeType="image/png">
+        <param key="offset" value="-36,28"/>
+      </asset>
+      <asset name="h_std_ptl_7808_3_4" mimeType="image/png">
+        <param key="offset" value="-33,33"/>
+      </asset>
+      <asset name="h_std_ptl_7808_0_4" mimeType="image/png">
+        <param key="offset" value="-37,23"/>
+      </asset>
+      <asset name="h_std_ptl_7808_1_4" mimeType="image/png">
+        <param key="offset" value="-34,25"/>
+      </asset>
+      <asset name="h_std_ptl_7808_2_4" mimeType="image/png">
+        <param key="offset" value="-31,29"/>
+      </asset>
+      <asset name="h_std_pt_7808_7_5" mimeType="image/png">
+        <param key="offset" value="-34,29"/>
+      </asset>
+      <asset name="h_std_pt_7808_3_5" mimeType="image/png">
+        <param key="offset" value="-30,29"/>
+      </asset>
+      <asset name="h_std_pt_7808_0_5" mimeType="image/png">
+        <param key="offset" value="-34,26"/>
+      </asset>
+      <asset name="h_std_pt_7808_1_5" mimeType="image/png">
+        <param key="offset" value="-35,26"/>
+      </asset>
+      <asset name="h_std_pt_7808_2_5" mimeType="image/png">
+        <param key="offset" value="-29,28"/>
+      </asset>
+      <asset name="h_std_ptl_7808_7_5" mimeType="image/png">
+        <param key="offset" value="-36,28"/>
+      </asset>
+      <asset name="h_std_ptl_7808_3_5" mimeType="image/png">
+        <param key="offset" value="-33,33"/>
+      </asset>
+      <asset name="h_std_ptl_7808_0_5" mimeType="image/png">
+        <param key="offset" value="-37,23"/>
+      </asset>
+      <asset name="h_std_ptl_7808_1_5" mimeType="image/png">
+        <param key="offset" value="-34,25"/>
+      </asset>
+      <asset name="h_std_ptl_7808_2_5" mimeType="image/png">
+        <param key="offset" value="-31,29"/>
+      </asset>
+      <asset name="h_std_pt_7808_7_6" mimeType="image/png">
+        <param key="offset" value="-34,29"/>
+      </asset>
+      <asset name="h_std_pt_7808_3_6" mimeType="image/png">
+        <param key="offset" value="-30,29"/>
+      </asset>
+      <asset name="h_std_pt_7808_0_6" mimeType="image/png">
+        <param key="offset" value="-34,26"/>
+      </asset>
+      <asset name="h_std_pt_7808_1_6" mimeType="image/png">
+        <param key="offset" value="-35,26"/>
+      </asset>
+      <asset name="h_std_pt_7808_2_6" mimeType="image/png">
+        <param key="offset" value="-29,28"/>
+      </asset>
+      <asset name="h_std_ptl_7808_7_6" mimeType="image/png">
+        <param key="offset" value="-36,28"/>
+      </asset>
+      <asset name="h_std_ptl_7808_3_6" mimeType="image/png">
+        <param key="offset" value="-33,33"/>
+      </asset>
+      <asset name="h_std_ptl_7808_0_6" mimeType="image/png">
+        <param key="offset" value="-37,23"/>
+      </asset>
+      <asset name="h_std_ptl_7808_1_6" mimeType="image/png">
+        <param key="offset" value="-34,25"/>
+      </asset>
+      <asset name="h_std_ptl_7808_2_6" mimeType="image/png">
+        <param key="offset" value="-31,29"/>
+      </asset>
+      <asset name="h_std_pt_7808_7_7" mimeType="image/png">
+        <param key="offset" value="-34,29"/>
+      </asset>
+      <asset name="h_std_pt_7808_3_7" mimeType="image/png">
+        <param key="offset" value="-30,29"/>
+      </asset>
+      <asset name="h_std_pt_7808_0_7" mimeType="image/png">
+        <param key="offset" value="-34,26"/>
+      </asset>
+      <asset name="h_std_pt_7808_1_7" mimeType="image/png">
+        <param key="offset" value="-35,26"/>
+      </asset>
+      <asset name="h_std_pt_7808_2_7" mimeType="image/png">
+        <param key="offset" value="-29,28"/>
+      </asset>
+      <asset name="h_std_ptl_7808_7_7" mimeType="image/png">
+        <param key="offset" value="-36,28"/>
+      </asset>
+      <asset name="h_std_ptl_7808_3_7" mimeType="image/png">
+        <param key="offset" value="-33,33"/>
+      </asset>
+      <asset name="h_std_ptl_7808_0_7" mimeType="image/png">
+        <param key="offset" value="-37,23"/>
+      </asset>
+      <asset name="h_std_ptl_7808_1_7" mimeType="image/png">
+        <param key="offset" value="-34,25"/>
+      </asset>
+      <asset name="h_std_ptl_7808_2_7" mimeType="image/png">
+        <param key="offset" value="-31,29"/>
+      </asset>
+      <asset name="h_sit_pt_7808_0_0" mimeType="image/png">
+        <param key="offset" value="-37,56"/>
+      </asset>
+      <asset name="h_sit_ptr_7808_0_0" mimeType="image/png">
+        <param key="offset" value="-36,29"/>
+      </asset>
+      <asset name="h_sit_ptr_7808_2_0" mimeType="image/png">
+        <param key="offset" value="-27,31"/>
+      </asset>
+      <asset name="h_sit_pt_7808_2_0" mimeType="image/png">
+        <param key="offset" value="-26,46"/>
+      </asset>
+      <asset name="h_crr_ptr_7808_7_0" mimeType="image/png">
+        <param key="offset" value="-42,13"/>
+      </asset>
+      <asset name="h_crr_ptr_7808_3_0" mimeType="image/png">
+        <param key="offset" value="1,13"/>
+      </asset>
+      <asset name="h_crr_ptr_7808_0_0" mimeType="image/png">
+        <param key="offset" value="-34,11"/>
+      </asset>
+      <asset name="h_crr_ptr_7808_1_0" mimeType="image/png">
+        <param key="offset" value="-18,8"/>
+      </asset>
+      <asset name="h_crr_ptr_7808_2_0" mimeType="image/png">
+        <param key="offset" value="1,13"/>
+      </asset>
+      <asset name="h_crr_ptl_7808_6_0" mimeType="image/png">
+        <param key="offset" value="0,11"/>
+      </asset>
+      <asset name="h_crr_ptl_7808_5_0" mimeType="image/png">
+        <param key="offset" value="-19,8"/>
+      </asset>
+      <asset name="h_crr_ptl_7808_4_0" mimeType="image/png">
+        <param key="offset" value="-32,13"/>
+      </asset>
+      <asset name="h_crr_ptr_7808_6_0" mimeType="image/png">
+        <param key="offset" value="-36,18"/>
+      </asset>
+      <asset name="h_crr_ptr_7808_5_0" mimeType="image/png">
+        <param key="offset" value="-34,18"/>
+      </asset>
+      <asset name="h_crr_ptr_7808_4_0" mimeType="image/png">
+        <param key="offset" value="-29,17"/>
+      </asset>
+      <asset name="h_crr_ptl_7808_7_0" mimeType="image/png">
+        <param key="offset" value="-36,28"/>
+      </asset>
+      <asset name="h_crr_ptl_7808_3_0" mimeType="image/png">
+        <param key="offset" value="-33,33"/>
+      </asset>
+      <asset name="h_crr_ptl_7808_0_0" mimeType="image/png">
+        <param key="offset" value="-37,23"/>
+      </asset>
+      <asset name="h_crr_ptl_7808_1_0" mimeType="image/png">
+        <param key="offset" value="-34,25"/>
+      </asset>
+      <asset name="h_crr_ptl_7808_2_0" mimeType="image/png">
+        <param key="offset" value="-31,29"/>
+      </asset>
+      <asset name="h_drk_ptr_7808_7_0" mimeType="image/png">
+        <param key="offset" value="-42,13"/>
+      </asset>
+      <asset name="h_drk_ptr_7808_3_0" mimeType="image/png">
+        <param key="offset" value="1,13"/>
+      </asset>
+      <asset name="h_drk_ptr_7808_0_0" mimeType="image/png">
+        <param key="offset" value="-34,11"/>
+      </asset>
+      <asset name="h_drk_ptr_7808_1_0" mimeType="image/png">
+        <param key="offset" value="-18,8"/>
+      </asset>
+      <asset name="h_drk_ptr_7808_2_0" mimeType="image/png">
+        <param key="offset" value="1,13"/>
+      </asset>
+      <asset name="h_drk_ptl_7808_6_0" mimeType="image/png">
+        <param key="offset" value="0,11"/>
+      </asset>
+      <asset name="h_drk_ptl_7808_5_0" mimeType="image/png">
+        <param key="offset" value="-19,8"/>
+      </asset>
+      <asset name="h_drk_ptl_7808_4_0" mimeType="image/png">
+        <param key="offset" value="-32,13"/>
+      </asset>
+      <asset name="h_drk_ptr_7808_6_0" mimeType="image/png">
+        <param key="offset" value="-36,18"/>
+      </asset>
+      <asset name="h_drk_ptr_7808_5_0" mimeType="image/png">
+        <param key="offset" value="-34,18"/>
+      </asset>
+      <asset name="h_drk_ptr_7808_4_0" mimeType="image/png">
+        <param key="offset" value="-29,17"/>
+      </asset>
+      <asset name="h_drk_ptl_7808_7_0" mimeType="image/png">
+        <param key="offset" value="-36,28"/>
+      </asset>
+      <asset name="h_drk_ptl_7808_3_0" mimeType="image/png">
+        <param key="offset" value="-33,33"/>
+      </asset>
+      <asset name="h_drk_ptl_7808_0_0" mimeType="image/png">
+        <param key="offset" value="-37,23"/>
+      </asset>
+      <asset name="h_drk_ptl_7808_1_0" mimeType="image/png">
+        <param key="offset" value="-34,25"/>
+      </asset>
+      <asset name="h_drk_ptl_7808_2_0" mimeType="image/png">
+        <param key="offset" value="-31,29"/>
+      </asset>
+      <asset name="h_wav_ptl_7808_7_0" mimeType="image/png">
+        <param key="offset" value="-36,28"/>
+      </asset>
+      <asset name="h_wav_ptl_7808_3_0" mimeType="image/png">
+        <param key="offset" value="-33,33"/>
+      </asset>
+      <asset name="h_wav_ptl_7808_0_0" mimeType="image/png">
+        <param key="offset" value="-37,23"/>
+      </asset>
+      <asset name="h_wav_ptl_7808_1_0" mimeType="image/png">
+        <param key="offset" value="-34,25"/>
+      </asset>
+      <asset name="h_wav_ptl_7808_2_0" mimeType="image/png">
+        <param key="offset" value="-31,29"/>
+      </asset>
+      <asset name="h_wav_ptl_7808_7_1" mimeType="image/png">
+        <param key="offset" value="-36,28"/>
+      </asset>
+      <asset name="h_wav_ptl_7808_3_1" mimeType="image/png">
+        <param key="offset" value="-33,33"/>
+      </asset>
+      <asset name="h_wav_ptl_7808_0_1" mimeType="image/png">
+        <param key="offset" value="-37,23"/>
+      </asset>
+      <asset name="h_wav_ptl_7808_1_1" mimeType="image/png">
+        <param key="offset" value="-34,25"/>
+      </asset>
+      <asset name="h_wav_ptl_7808_2_1" mimeType="image/png">
+        <param key="offset" value="-31,29"/>
+      </asset>
+      <asset name="h_wav_ptl_7808_6_0" mimeType="image/png">
+        <param key="offset" value="0,11"/>
+      </asset>
+      <asset name="h_wav_ptl_7808_5_0" mimeType="image/png">
+        <param key="offset" value="-19,8"/>
+      </asset>
+      <asset name="h_wav_ptl_7808_4_0" mimeType="image/png">
+        <param key="offset" value="-32,13"/>
+      </asset>
+      <asset name="h_wav_ptl_7808_6_1" mimeType="image/png">
+        <param key="offset" value="0,11"/>
+      </asset>
+      <asset name="h_wav_ptl_7808_5_1" mimeType="image/png">
+        <param key="offset" value="-19,8"/>
+      </asset>
+      <asset name="h_wav_ptl_7808_4_1" mimeType="image/png">
+        <param key="offset" value="-32,13"/>
+      </asset>
+      <asset name="h_wlk_ptr_7808_7_0" mimeType="image/png">
+        <param key="offset" value="-42,13"/>
+      </asset>
+      <asset name="h_wlk_ptr_7808_3_0" mimeType="image/png">
+        <param key="offset" value="1,13"/>
+      </asset>
+      <asset name="h_wlk_ptr_7808_0_0" mimeType="image/png">
+        <param key="offset" value="-34,11"/>
+      </asset>
+      <asset name="h_wlk_ptr_7808_1_0" mimeType="image/png">
+        <param key="offset" value="-18,8"/>
+      </asset>
+      <asset name="h_wlk_ptr_7808_2_0" mimeType="image/png">
+        <param key="offset" value="1,13"/>
+      </asset>
+      <asset name="h_wlk_ptr_7808_7_1" mimeType="image/png">
+        <param key="offset" value="-42,15"/>
+      </asset>
+      <asset name="h_wlk_ptr_7808_3_1" mimeType="image/png">
+        <param key="offset" value="-1,15"/>
+      </asset>
+      <asset name="h_wlk_ptr_7808_0_1" mimeType="image/png">
+        <param key="offset" value="-34,13"/>
+      </asset>
+      <asset name="h_wlk_ptr_7808_1_1" mimeType="image/png">
+        <param key="offset" value="-20,10"/>
+      </asset>
+      <asset name="h_wlk_ptr_7808_2_1" mimeType="image/png">
+        <param key="offset" value="-1,15"/>
+      </asset>
+      <asset name="h_wlk_ptr_7808_7_2" mimeType="image/png">
+        <param key="offset" value="-42,13"/>
+      </asset>
+      <asset name="h_wlk_ptr_7808_3_2" mimeType="image/png">
+        <param key="offset" value="-1,13"/>
+      </asset>
+      <asset name="h_wlk_ptr_7808_0_2" mimeType="image/png">
+        <param key="offset" value="-34,11"/>
+      </asset>
+      <asset name="h_wlk_ptr_7808_1_2" mimeType="image/png">
+        <param key="offset" value="-21,8"/>
+      </asset>
+      <asset name="h_wlk_ptr_7808_2_2" mimeType="image/png">
+        <param key="offset" value="-1,13"/>
+      </asset>
+      <asset name="h_wlk_ptr_7808_7_3" mimeType="image/png">
+        <param key="offset" value="-42,15"/>
+      </asset>
+      <asset name="h_wlk_ptr_7808_3_3" mimeType="image/png">
+        <param key="offset" value="-1,15"/>
+      </asset>
+      <asset name="h_wlk_ptr_7808_0_3" mimeType="image/png">
+        <param key="offset" value="-34,13"/>
+      </asset>
+      <asset name="h_wlk_ptr_7808_1_3" mimeType="image/png">
+        <param key="offset" value="-20,10"/>
+      </asset>
+      <asset name="h_wlk_ptr_7808_2_3" mimeType="image/png">
+        <param key="offset" value="-1,15"/>
+      </asset>
+      <asset name="h_wlk_pt_7808_7_0" mimeType="image/png">
+        <param key="offset" value="-34,29"/>
+      </asset>
+      <asset name="h_wlk_pt_7808_3_0" mimeType="image/png">
+        <param key="offset" value="-30,29"/>
+      </asset>
+      <asset name="h_wlk_pt_7808_0_0" mimeType="image/png">
+        <param key="offset" value="-34,26"/>
+      </asset>
+      <asset name="h_wlk_pt_7808_1_0" mimeType="image/png">
+        <param key="offset" value="-35,26"/>
+      </asset>
+      <asset name="h_wlk_pt_7808_2_0" mimeType="image/png">
+        <param key="offset" value="-29,28"/>
+      </asset>
+      <asset name="h_wlk_ptl_7808_7_0" mimeType="image/png">
+        <param key="offset" value="-36,28"/>
+      </asset>
+      <asset name="h_wlk_ptl_7808_3_0" mimeType="image/png">
+        <param key="offset" value="-33,33"/>
+      </asset>
+      <asset name="h_wlk_ptl_7808_0_0" mimeType="image/png">
+        <param key="offset" value="-37,23"/>
+      </asset>
+      <asset name="h_wlk_ptl_7808_1_0" mimeType="image/png">
+        <param key="offset" value="-34,25"/>
+      </asset>
+      <asset name="h_wlk_ptl_7808_2_0" mimeType="image/png">
+        <param key="offset" value="-31,29"/>
+      </asset>
+      <asset name="h_wlk_pt_7808_7_1" mimeType="image/png">
+        <param key="offset" value="-34,29"/>
+      </asset>
+      <asset name="h_wlk_pt_7808_3_1" mimeType="image/png">
+        <param key="offset" value="-30,29"/>
+      </asset>
+      <asset name="h_wlk_pt_7808_0_1" mimeType="image/png">
+        <param key="offset" value="-34,26"/>
+      </asset>
+      <asset name="h_wlk_pt_7808_1_1" mimeType="image/png">
+        <param key="offset" value="-35,26"/>
+      </asset>
+      <asset name="h_wlk_pt_7808_2_1" mimeType="image/png">
+        <param key="offset" value="-29,28"/>
+      </asset>
+      <asset name="h_wlk_ptl_7808_7_1" mimeType="image/png">
+        <param key="offset" value="-36,28"/>
+      </asset>
+      <asset name="h_wlk_ptl_7808_3_1" mimeType="image/png">
+        <param key="offset" value="-33,33"/>
+      </asset>
+      <asset name="h_wlk_ptl_7808_0_1" mimeType="image/png">
+        <param key="offset" value="-37,23"/>
+      </asset>
+      <asset name="h_wlk_ptl_7808_1_1" mimeType="image/png">
+        <param key="offset" value="-34,25"/>
+      </asset>
+      <asset name="h_wlk_ptl_7808_2_1" mimeType="image/png">
+        <param key="offset" value="-31,29"/>
+      </asset>
+      <asset name="h_wlk_pt_7808_7_2" mimeType="image/png">
+        <param key="offset" value="-34,29"/>
+      </asset>
+      <asset name="h_wlk_pt_7808_3_2" mimeType="image/png">
+        <param key="offset" value="-30,29"/>
+      </asset>
+      <asset name="h_wlk_pt_7808_0_2" mimeType="image/png">
+        <param key="offset" value="-34,26"/>
+      </asset>
+      <asset name="h_wlk_pt_7808_1_2" mimeType="image/png">
+        <param key="offset" value="-35,26"/>
+      </asset>
+      <asset name="h_wlk_pt_7808_2_2" mimeType="image/png">
+        <param key="offset" value="-29,28"/>
+      </asset>
+      <asset name="h_wlk_ptl_7808_7_2" mimeType="image/png">
+        <param key="offset" value="-36,28"/>
+      </asset>
+      <asset name="h_wlk_ptl_7808_3_2" mimeType="image/png">
+        <param key="offset" value="-33,33"/>
+      </asset>
+      <asset name="h_wlk_ptl_7808_0_2" mimeType="image/png">
+        <param key="offset" value="-37,23"/>
+      </asset>
+      <asset name="h_wlk_ptl_7808_1_2" mimeType="image/png">
+        <param key="offset" value="-34,25"/>
+      </asset>
+      <asset name="h_wlk_ptl_7808_2_2" mimeType="image/png">
+        <param key="offset" value="-31,29"/>
+      </asset>
+      <asset name="h_wlk_pt_7808_7_3" mimeType="image/png">
+        <param key="offset" value="-34,29"/>
+      </asset>
+      <asset name="h_wlk_pt_7808_3_3" mimeType="image/png">
+        <param key="offset" value="-30,29"/>
+      </asset>
+      <asset name="h_wlk_pt_7808_0_3" mimeType="image/png">
+        <param key="offset" value="-34,26"/>
+      </asset>
+      <asset name="h_wlk_pt_7808_1_3" mimeType="image/png">
+        <param key="offset" value="-35,26"/>
+      </asset>
+      <asset name="h_wlk_pt_7808_2_3" mimeType="image/png">
+        <param key="offset" value="-29,28"/>
+      </asset>
+      <asset name="h_wlk_ptl_7808_7_3" mimeType="image/png">
+        <param key="offset" value="-36,28"/>
+      </asset>
+      <asset name="h_wlk_ptl_7808_3_3" mimeType="image/png">
+        <param key="offset" value="-33,33"/>
+      </asset>
+      <asset name="h_wlk_ptl_7808_0_3" mimeType="image/png">
+        <param key="offset" value="-37,23"/>
+      </asset>
+      <asset name="h_wlk_ptl_7808_1_3" mimeType="image/png">
+        <param key="offset" value="-34,25"/>
+      </asset>
+      <asset name="h_wlk_ptl_7808_2_3" mimeType="image/png">
+        <param key="offset" value="-31,29"/>
+      </asset>
+    </assets>
+  </library>
+</manifest>
