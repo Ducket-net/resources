@@ -1,0 +1,16 @@
+<?xml version='1.0' encoding='utf-8'?>
+<manifest>
+  <library name="wf_act_remove_group" version="0.1">
+    <assets>
+      <asset name="index" mimeType="text/xml" />
+      <asset name="wf_act_remove_group_visualization" mimeType="text/xml" />
+      <asset name="wf_act_remove_group_assets" mimeType="text/xml" />
+      <asset name="wf_act_remove_group_logic" mimeType="text/xml" />
+      <asset name="wf_act_remove_group_64_a_0_0" mimeType="image/png" />
+      <asset name="wf_act_remove_group_64_a_0_1" mimeType="image/png" />
+      <asset name="wf_act_remove_group_64_a_0_10" mimeType="image/png" />
+      <asset name="wf_act_remove_group_64_a_0_2" mimeType="image/png" />
+      <asset name="wf_act_remove_group_icon_a" mimeType="image/png" />
+    </assets>
+  </library>
+</manifest>

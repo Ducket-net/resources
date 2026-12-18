@@ -1,0 +1,70 @@
+<?xml version='1.0' encoding='utf-8'?>
+<visualizationData type="wf_trg_ui_closed">
+  <graphics>
+    <visualization size="1" layerCount="1" angle="360" />
+    <visualization size="64" layerCount="1" angle="45">
+      <layers>
+        <layer id="0" />
+      </layers>
+      <directions>
+        <direction id="0" />
+        <direction id="6" />
+      </directions>
+      <colors />
+      <animations>
+        <animation id="0">
+          <animationLayer id="0" frameRepeat="1">
+            <frameSequence>
+              <frame id="0" />
+            </frameSequence>
+          </animationLayer>
+        </animation>
+        <animation id="1">
+          <animationLayer id="0" frameRepeat="1">
+            <frameSequence>
+              <frame id="0" />
+            </frameSequence>
+          </animationLayer>
+        </animation>
+        <animation id="100" transitionTo="1">
+          <animationLayer id="0" frameRepeat="2">
+            <frameSequence>
+              <frame id="1" />
+              <frame id="2" />
+              <frame id="2" />
+              <frame id="2" />
+              <frame id="2" />
+              <frame id="2" />
+              <frame id="2" />
+              <frame id="2" />
+              <frame id="1" />
+              <frame id="10" />
+              <frame id="10" />
+              <frame id="10" />
+              <frame id="10" />
+            </frameSequence>
+          </animationLayer>
+        </animation>
+        <animation id="101" transitionTo="0">
+          <animationLayer id="0" frameRepeat="2">
+            <frameSequence>
+              <frame id="1" />
+              <frame id="2" />
+              <frame id="2" />
+              <frame id="2" />
+              <frame id="2" />
+              <frame id="2" />
+              <frame id="2" />
+              <frame id="2" />
+              <frame id="1" />
+              <frame id="10" />
+              <frame id="10" />
+              <frame id="10" />
+              <frame id="10" />
+            </frameSequence>
+          </animationLayer>
+        </animation>
+      </animations>
+    </visualization>
+  </graphics>
+</visualizationData>

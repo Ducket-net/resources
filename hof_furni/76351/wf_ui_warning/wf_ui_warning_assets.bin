@@ -1,0 +1,8 @@
+<?xml version='1.0' encoding='utf-8'?>
+<assets>
+  <asset name="wf_ui_warning_icon_a" x="15" y="15" />
+  <asset name="wf_ui_warning_64_a_0_0" x="32" y="24" />
+  <asset name="wf_ui_warning_64_sd_0_0" x="30" y="16" />
+  <asset name="wf_ui_warning_64_a_2_0" x="32" y="24" source="wf_ui_warning_64_a_0_0" flipH="1" />
+  <asset name="wf_ui_warning_64_sd_2_0" x="30" y="16" source="wf_ui_warning_64_sd_0_0" flipH="1" />
+</assets>

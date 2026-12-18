@@ -1,0 +1,14 @@
+<?xml version='1.0' encoding='utf-8'?>
+<manifest>
+  <library name="wf_ui_warning" version="0.1">
+    <assets>
+      <asset name="index" mimeType="text/xml" />
+      <asset name="wf_ui_warning_64_a_0_0" mimeType="image/png" />
+      <asset name="wf_ui_warning_64_sd_0_0" mimeType="image/png" />
+      <asset name="wf_ui_warning_assets" mimeType="text/xml" />
+      <asset name="wf_ui_warning_icon_a" mimeType="image/png" />
+      <asset name="wf_ui_warning_logic" mimeType="text/xml" />
+      <asset name="wf_ui_warning_visualization" mimeType="text/xml" />
+    </assets>
+  </library>
+</manifest>

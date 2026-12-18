@@ -1,0 +1,16 @@
+<?xml version='1.0' encoding='utf-8'?>
+<manifest>
+  <library name="wf_trg_ui_closed" version="0.1">
+    <assets>
+      <asset name="index" mimeType="text/xml" />
+      <asset name="wf_trg_ui_closed_visualization" mimeType="text/xml" />
+      <asset name="wf_trg_ui_closed_assets" mimeType="text/xml" />
+      <asset name="wf_trg_ui_closed_logic" mimeType="text/xml" />
+      <asset name="wf_trg_ui_closed_64_a_0_0" mimeType="image/png" />
+      <asset name="wf_trg_ui_closed_64_a_0_1" mimeType="image/png" />
+      <asset name="wf_trg_ui_closed_64_a_0_10" mimeType="image/png" />
+      <asset name="wf_trg_ui_closed_64_a_0_2" mimeType="image/png" />
+      <asset name="wf_trg_ui_closed_icon_a" mimeType="image/png" />
+    </assets>
+  </library>
+</manifest>

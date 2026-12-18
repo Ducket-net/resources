@@ -1,0 +1,13 @@
+<?xml version='1.0' encoding='utf-8'?>
+<objectData type="wf_act_cine_control_camera">
+  <model>
+    <dimensions x="1" y="1" z="0.65" />
+    <directions>
+      <direction id="0" />
+      <direction id="90" />
+    </directions>
+  </model>
+  <particlesystems>
+    <particlesystem size="64" />
+  </particlesystems>
+</objectData>
